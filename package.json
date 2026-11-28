@@ -17,17 +17,17 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "~6.7.2",
-    "@sentry/astro": "^10.44.0",
-    "astro": "^7.1.6"
+    "@sentry/astro": "^10.78.0",
+    "astro": "^7.4.13"
   },
   "devDependencies": {
-    "@playwright/test": "^1.58.2",
-    "@types/node": "^22.19.15",
-    "@typescript-eslint/parser": "^8.57.1",
-    "eslint": "^9.39.4",
-    "eslint-plugin-astro": "^1.6.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.20.7",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-astro": "^1.7.0",
     "husky": "^9.1.7",
-    "prettier": "^3.8.1",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^0.14.1"
   }
 }
