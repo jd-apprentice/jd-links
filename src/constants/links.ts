@@ -32,15 +32,35 @@ export default [
         url: "https://blog.jonathan.com.ar",
         icon: "fas fa-blog",
       },
+    ],
+  },
+  {
+    group: "🚀 Projects",
+    items: [
       {
-        title: "BugBounty",
-        url: "https://www.openbugbounty.org/researchers/dyallo/",
+        title: "Mainhost",
+        url: "https://mainhost.dyallab.com.ar/",
+        icon: "fas fa-server",
+      },
+      {
+        title: "Dyabox",
+        url: "https://dyabox.dyallab.com.ar/",
+        icon: "fas fa-store",
+      },
+      {
+        title: "HenKaiPan",
+        url: "https://henkaipan.dyallab.com.ar/",
         icon: "fas fa-shield-alt",
       },
       {
-        title: "HackTheBox",
-        url: "https://app.hackthebox.com/profile/834305",
-        icon: "fas fa-terminal",
+        title: "Melodias Studio",
+        url: "https://github.com/melodias8bit/melodias-studio",
+        icon: "fas fa-music",
+      },
+      {
+        title: "Frieren Desk",
+        url: "https://frieren-labs.github.io/frieren-desk/",
+        icon: "fas fa-desktop",
       },
     ],
   },
